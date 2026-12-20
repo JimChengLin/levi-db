@@ -22,3 +22,9 @@
 - Divsufsort
 - CritBitTree
 - People who shares knowledge freely
+
+## License
+
+The original work by JimChengLin is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+
+Code from [LevelDB](third_party/leveldb/LICENSE) and [cpp-lru-cache](third_party/cpp-lru-cache/LICENSE) retains its original licenses. Submodules retain their own licenses.
